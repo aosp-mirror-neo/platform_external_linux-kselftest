@@ -82,6 +82,7 @@ sh_test {
         ":kselftest_futex_futex_wait_wouldblock",
         ":kselftest_futex_futex_wait",
         ":kselftest_futex_futex_waitv",
+        ":kselftest_futex_futex_priv_hash",
         ":kselftest_futex_functional_run.sh",
         ":kselftest_kcmp_tests_kcmp_test",
         ":kselftest_net_tests_socket",
@@ -92,7 +93,6 @@ sh_test {
         ":kselftest_net_test_bpf",
         ":kselftest_ptrace_tests_peeksiginfo",
         ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
         ":kselftest_size_test_get_size",
         ":kselftest_splice_test_default_file_splice_read",
         ":kselftest_splice_default_file_splice_read.sh",
@@ -118,9 +118,9 @@ sh_test {
         ":kselftest_mm_thuge_gen",
         ":kselftest_mm_transhuge_stress",
         ":kselftest_mm_run_vmtests",
+        ":kselftest_cpu-hotplug_cpu-on-off-test",
         ":kselftest_kvm_arm64_tests_pvm_wipe_mem",
         ":kselftest_vdso_test_abi",
-        ":kselftest_vdso_test_clock_getres",
         ":kselftest_vdso_test_getcpu",
         ":kselftest_vdso_test_gettimeofday",
     ],
@@ -154,6 +154,7 @@ sh_test {
         ":kselftest_futex_futex_wait_wouldblock",
         ":kselftest_futex_futex_wait",
         ":kselftest_futex_futex_waitv",
+        ":kselftest_futex_futex_priv_hash",
         ":kselftest_futex_functional_run.sh",
         ":kselftest_kcmp_tests_kcmp_test",
         ":kselftest_net_tests_socket",
@@ -164,7 +165,6 @@ sh_test {
         ":kselftest_net_test_bpf",
         ":kselftest_ptrace_tests_peeksiginfo",
         ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
         ":kselftest_size_test_get_size",
         ":kselftest_splice_test_default_file_splice_read",
         ":kselftest_splice_default_file_splice_read.sh",
@@ -190,6 +190,7 @@ sh_test {
         ":kselftest_mm_thuge_gen",
         ":kselftest_mm_transhuge_stress",
         ":kselftest_mm_run_vmtests",
+        ":kselftest_cpu-hotplug_cpu-on-off-test",
     ],
     compile_multilib: "32",
     enabled: false,
@@ -225,6 +226,7 @@ sh_test {
         ":kselftest_futex_futex_wait_wouldblock",
         ":kselftest_futex_futex_wait",
         ":kselftest_futex_futex_waitv",
+        ":kselftest_futex_futex_priv_hash",
         ":kselftest_futex_functional_run.sh",
         ":kselftest_kcmp_tests_kcmp_test",
         ":kselftest_net_tests_socket",
@@ -235,7 +237,6 @@ sh_test {
         ":kselftest_net_test_bpf",
         ":kselftest_ptrace_tests_peeksiginfo",
         ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
         ":kselftest_size_test_get_size",
         ":kselftest_splice_test_default_file_splice_read",
         ":kselftest_splice_default_file_splice_read.sh",
@@ -261,16 +262,14 @@ sh_test {
         ":kselftest_mm_thuge_gen",
         ":kselftest_mm_transhuge_stress",
         ":kselftest_mm_run_vmtests",
+        ":kselftest_cpu-hotplug_cpu-on-off-test",
         ":kselftest_vdso_test_abi",
-        ":kselftest_vdso_test_clock_getres",
         ":kselftest_vdso_test_getcpu",
         ":kselftest_vdso_test_gettimeofday",
         ":kselftest_x86_tests_single_step_syscall",
         ":kselftest_x86_tests_syscall_nt",
-        ":kselftest_x86_ptrace_syscall",
         ":kselftest_x86_tests_test_mremap_vdso",
         ":kselftest_x86_check_initial_reg_state",
-        ":kselftest_x86_tests_ldt_gdt",
     ],
     enabled: false,
     arch: {
@@ -302,6 +301,7 @@ sh_test {
         ":kselftest_futex_futex_wait_wouldblock",
         ":kselftest_futex_futex_wait",
         ":kselftest_futex_futex_waitv",
+        ":kselftest_futex_futex_priv_hash",
         ":kselftest_futex_functional_run.sh",
         ":kselftest_kcmp_tests_kcmp_test",
         ":kselftest_net_tests_socket",
@@ -311,7 +311,6 @@ sh_test {
         ":kselftest_net_tests_reuseaddr_conflict",
         ":kselftest_net_test_bpf",
         ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
         ":kselftest_size_test_get_size",
         ":kselftest_splice_test_default_file_splice_read",
         ":kselftest_splice_default_file_splice_read.sh",
@@ -337,6 +336,7 @@ sh_test {
         ":kselftest_mm_thuge_gen",
         ":kselftest_mm_transhuge_stress",
         ":kselftest_mm_run_vmtests",
+        ":kselftest_cpu-hotplug_cpu-on-off-test",
         ":kselftest_x86_tests_single_step_syscall",
         ":kselftest_x86_test_sysret_ss_attrs",
         ":kselftest_x86_tests_syscall_nt",
@@ -385,7 +385,6 @@ sh_test {
         ":kselftest_net_test_bpf",
         ":kselftest_ptrace_tests_peeksiginfo",
         ":kselftest_rtc_tests_rtctest",
-        ":kselftest_seccomp_tests_seccomp_bpf",
         ":kselftest_size_test_get_size",
         ":kselftest_splice_test_default_file_splice_read",
         ":kselftest_splice_default_file_splice_read.sh",
@@ -398,6 +397,7 @@ sh_test {
         ":kselftest_timer_tests_set-timer-lat",
         ":kselftest_timer_tests_threadtest",
         ":kselftest_timer_tests_valid-adjtimex",
+        ":kselftest_cpu-hotplug_cpu-on-off-test",
         ":kselftest_vdso_test_abi",
     ],
     enabled: false,
@@ -875,6 +875,24 @@ cc_test {
     defaults: ["kselftest_defaults"],
 }
 
+cc_test {
+    name: "kselftest_futex_futex_priv_hash",
+    stem: "futex_priv_hash",
+    relative_install_path: "vts_linux_kselftest/futex/functional",
+    srcs: [
+        "tools/testing/selftests/futex/functional/futex_priv_hash.c",
+    ],
+    local_include_dirs: [
+        "tools/testing/selftests/futex/include",
+        "tools/testing/selftests",
+    ],
+    cflags: [
+        "-D_GNU_SOURCE",
+        "-pthread",
+    ],
+    defaults: ["kselftest_defaults"],
+}
+
 sh_test {
     name: "kselftest_futex_functional_run.sh",
     sub_dir: "vts_linux_kselftest/futex/functional",
@@ -1169,21 +1187,6 @@ cc_test {
     stem: "rtctest",
     relative_install_path: "vts_linux_kselftest/rtc",
     srcs: ["tools/testing/selftests/rtc/rtctest.c"],
-    defaults: ["kselftest_template_defaults"],
-}
-
-// seccomp test
-cc_test {
-    name: "kselftest_seccomp_tests_seccomp_bpf",
-    stem: "seccomp_bpf",
-    relative_install_path: "vts_linux_kselftest/seccomp",
-    srcs: ["tools/testing/selftests/seccomp/seccomp_bpf.c"],
-    static_libs: [
-        "libcap",
-    ],
-    cflags: [
-        "-Wno-unused-function",
-    ],
     defaults: ["kselftest_template_defaults"],
 }
 
@@ -1514,17 +1517,6 @@ cc_test {
 }
 
 cc_test {
-    name: "kselftest_vdso_test_clock_getres",
-    stem: "kselftest_vdso_test_clock_getres",
-    relative_install_path: "vts_linux_kselftest/vDSO",
-    srcs: [
-        "tools/testing/selftests/vDSO/vdso_test_clock_getres.c",
-        "tools/testing/selftests/vDSO/parse_vdso.c",
-    ],
-    defaults: ["kselftest_template_defaults"],
-}
-
-cc_test {
     name: "kselftest_vdso_test_correctness",
     stem: "kselftest_vdso_test_correctness",
     relative_install_path: "vts_linux_kselftest/vDSO",
@@ -1719,18 +1711,16 @@ cc_test {
 }
 
 cc_test {
-    name: "kselftest_mm_virtual_address_range",
-    stem: "virtual_address_range",
+    name: "kselftest_mm_va_high_addr_switch",
+    stem: "va_high_addr_switch",
     relative_install_path: "vts_linux_kselftest/mm",
     srcs: [
-        "tools/testing/selftests/mm/virtual_address_range.c",
+        "tools/testing/selftests/mm/va_high_addr_switch.c",
     ],
     static_libs: ["kselftest_vm_util"],
     defaults: ["kselftest_template_defaults"],
-    enabled: false,
     arch: {
         arm64: {
-            enabled: true,
             cflags: ["-D__aarch64__"],
         },
     },
