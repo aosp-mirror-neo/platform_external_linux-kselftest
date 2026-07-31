@@ -50,7 +50,8 @@
 #include <unistd.h>
 #include "kselftest.h"
 
-#define NSEC_PER_SEC 1000000000ULL
+#define NSEC_PER_SEC 1000000000LL
+
 #define CLOCK_TAI 11
 
 time_t next_leap;
